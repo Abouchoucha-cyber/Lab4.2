@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List</title>
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class = "bg-gray-100 min-h-screen">
+    <main class="max-w-md mx-auto px-4 py-10">
+        <h1 class="text-2xl font-bold mb-4 text-center">Shopping List</h1>
+        <section class="bg-white p-4 rounded shadow">
+
+        <!-- how to add an item to the shopping list -->
+            <label for="item-input" class="block font-medium mb-1">Item</label>
+      <div class="flex gap-2">
+        <input type="text" id="item-input" placeholder="e.g. Milk"
+          class="flex-1 border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <button id="add-btn" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg">
+          Add Item
+        </button>
+      </div>
+      <p id="message" class="text-red-600 text-sm mt-1"></p>
+
+      <!-- search section -->
+       <label for="search-input" class="block font-medium mt-4 mb-1">Search</label>
+      <div class="flex gap-2">
+        <input type="text" id="search-input" placeholder="Search items"
+          class="flex-1 border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+    <ul id="shopping-list" class="mt-4 divide-y divide-gray-200"></ul>
+
+    <div class="text-center mt-4">
+        <button id="remove-btn" class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-lg">
+          Remove Last Item
+        </button>
+      </div>
+
+        </section>
+    </main>
+    
+</body>
+</html>
